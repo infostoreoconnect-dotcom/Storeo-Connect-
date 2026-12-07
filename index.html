@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Storeo — 1-Tap Bulk SMS Edition for Android</title>
+  <meta
+    name="description"
+    content="Storeo Direct Edition for Android. Send personalized bulk SMS offers straight from your SIM in one tap. Synced with your Storeo shop account."
+  />
+  <meta name="theme-color" content="#000000" />
+  <link rel="icon" type="image/png" href="./assets/logo.png" />
+
+  <!-- Typography: Bricolage Grotesque (display headings), Inter (app body), JetBrains Mono (chips/meta) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <!-- Top Navigation -->
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Storeo Home">
+        <img src="./assets/logo.png" alt="Storeo logo" class="brand-logo" width="40" height="40" />
+        <div class="brand-text">
+          <span class="brand-name">Storeo</span>
+          <span class="brand-sub">Direct Edition</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#features">Features</a>
+        <a href="./about.html">About</a>
+        <a href="./privacy.html">Privacy</a>
+        <a href="./terms.html">Terms</a>
+        <a href="./downloads/Storeo-Bulk-v1.0.3.apk" download="Storeo-Bulk-v1.0.3.apk" class="btn btn-sm btn-primary download-trigger">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+            <polyline points="7 10 12 15 17 10" />
+            <line x1="12" y1="15" x2="12" y2="3" />
+          </svg>
+          <span>Get APK</span>
+        </a>
+      </nav>
+
+      <div class="nav-mobile-actions">
+        <a href="./downloads/Storeo-Bulk-v1.0.3.apk" download="Storeo-Bulk-v1.0.3.apk" class="btn btn-sm btn-primary download-trigger">Get APK</a>
+        <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Open menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7" />
+            <line x1="4" y1="12" x2="20" y2="12" />
+            <line x1="4" y1="17" x2="20" y2="17" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <div class="mobile-drawer-links">
+        <a href="#features">Features</a>
+        <a href="#install">Install Guide</a>
+        <a href="./about.html">About Storeo</a>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./terms.html">Terms &amp; Conditions</a>
+        <a href="https://play.google.com/store/apps/details?id=com.storeo.app" target="_blank" rel="noopener noreferrer">Play Store App</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow anim-fade-up" style="--d: 0ms">
+            <span class="dot-live" aria-hidden="true"></span>
+            <span class="mono">Direct Edition · v1.0.3 APK</span>
+          </div>
+
+          <h1 class="hero-title anim-fade-up" style="--d: 90ms">
+            One tap.<br />
+            <span class="title-underline">Every customer</span> reached.
+          </h1>
+
+          <p class="hero-lead anim-fade-up" style="--d: 170ms">
+            Send personalized offers and shop updates straight from your Android SIM — zero copy-pasting, zero extra gateway.
+          </p>
+
+          <div class="hero-actions anim-fade-up" style="--d: 250ms" id="hero-cta">
+            <a
+              href="./downloads/Storeo-Bulk-v1.0.3.apk"
+              download="Storeo-Bulk-v1.0.3.apk"
+              class="btn btn-lg btn-primary download-trigger"
+            >
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+              <span>Download Android APK</span>
+            </a>
+
+            <a href="#install" class="btn btn-lg btn-ghost">
+              Install guide
+            </a>
+          </div>
+
+          <div class="hero-meta anim-fade-up" style="--d: 320ms">
+            <span>Android 7.0+</span>
+            <span class="sep" aria-hidden="true">·</span>
+            <span class="mono">97.4 MB</span>
+            <span class="sep" aria-hidden="true">·</span>
+            <span>Same Storeo login</span>
+          </div>
+        </div>
+
+        <!-- Interactive Storeo App Studio Stage -->
+        <div class="hero-visual anim-fade-up" style="--d: 180ms">
+          <div class="phone-stage">
+            <div class="stage-glow" aria-hidden="true"></div>
+
+            <!-- Desktop-only floating badges -->
+            <div class="float-badge float-badge-top" aria-hidden="true">
+              <span class="dot-emerald"></span>
+              <span>Direct SIM · No Gateway</span>
+            </div>
+
+            <div class="float-badge float-badge-bottom" id="float-status-badge" aria-hidden="true">
+              <span class="mono" id="float-status-text">Ready · 4 queued</span>
+            </div>
+
+            <div class="phone-frame" aria-label="Interactive Storeo Bulk SMS Preview">
+              <div class="phone-notch" aria-hidden="true"></div>
+
+              <div class="phone-screen">
+                <!-- App Top Bar -->
+                <div class="app-topbar">
+                  <div>
+                    <div class="app-screen-title">Mass Messaging</div>
+                    <div class="app-quota-pill">
+                      <span class="dot-emerald"></span>
+                      <span>1-Click Bulk SMS · <strong id="mock-quota">96</strong> left</span>
+                    </div>
+                  </div>
+                  <span class="app-badge-pro">Direct</span>
+                </div>
+
+                <!-- Personalization Chips -->
+                <div class="app-card">
+                  <div class="app-card-label">Tap template to preview</div>
+                  <div class="chip-row" role="group" aria-label="Template presets">
+                    <button type="button" class="var-chip is-active" data-template="festival">Festival Offer</button>
+                    <button type="button" class="var-chip" data-template="welcome">Welcome</button>
+                    <button type="button" class="var-chip" data-template="reminder">Reminder</button>
+                  </div>
+
+                  <div class="preview-box">
+                    <div class="preview-head">
+                      <span class="preview-eye">Live Preview — Aarav</span>
+                      <span class="mono preview-tag">{{first_name}}</span>
+                    </div>
+                    <p class="preview-msg" id="mock-preview-text">
+                      Happy celebrations, Aarav! Enjoy flat 20% off at Sharma Electronics today.
+                    </p>
+                  </div>
+                </div>
+
+                <!-- Recipients List -->
+                <div class="app-card recipients-card">
+                  <div class="recipients-head">
+                    <span>Selected Recipients</span>
+                    <span class="mono" id="mock-counter">4 / 4</span>
+                  </div>
+
+                  <ul class="recipient-list" id="mock-recipients">
+                    <li class="recipient-row">
+                      <div>
+                        <strong>Aarav Patel</strong>
+                        <small>+91 98••• ••210</small>
+                      </div>
+                      <span class="status-pill" data-status>Ready</span>
+                    </li>
+                    <li class="recipient-row">
+                      <div>
+                        <strong>Neha Verma</strong>
+                        <small>+91 97••• ••418</small>
+                      </div>
+                      <span class="status-pill" data-status>Ready</span>
+                    </li>
+                    <li class="recipient-row">
+                      <div>
+                        <strong>Rohan Mehta</strong>
+                        <small>+91 99••• ••805</small>
+                      </div>
+                      <span class="status-pill" data-status>Ready</span>
+                    </li>
+                    <li class="recipient-row">
+                      <div>
+                        <strong>Priya Nair</strong>
+                        <small>+91 96••• ••332</small>
+                      </div>
+                      <span class="status-pill" data-status>Ready</span>
+                    </li>
+                  </ul>
+
+                  <div class="mock-progress-wrap" id="mock-progress-wrap" hidden>
+                    <div class="mock-progress-bar">
+                      <div class="mock-progress-fill" id="mock-progress-fill"></div>
+                    </div>
+                    <span class="mock-progress-label" id="mock-progress-label">Sending 0 of 4...</span>
+                  </div>
+                </div>
+
+                <!-- Send Button inside Phone -->
+                <button type="button" class="app-send-btn" id="mock-send-btn">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="22" y1="2" x2="11" y2="13" />
+                    <polygon points="22 2 15 22 11 13 2 9 22 2" />
+                  </svg>
+                  <span id="mock-send-label">Send to 4 Customers</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Benefits Bento Grid -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-head-left">
+            <span class="section-kicker mono">Why Direct Edition</span>
+            <h2 class="section-title">Built for shop owners who send fast.</h2>
+          </div>
+          <p class="section-side-note">
+            Same Storeo workspace, rebuilt for automatic SIM dispatch.
+          </p>
+        </div>
+
+        <div class="bento-grid">
+          <article class="bento-card reveal" style="--rd: 0ms">
+            <div class="bento-top">
+              <div class="bento-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+                </svg>
+              </div>
+              <span class="bento-tag mono">01 · AUTO</span>
+            </div>
+            <h3>1-Click Bulk Dispatch</h3>
+            <p>Messages go out sequentially in the background from your SIM without opening the SMS app.</p>
+          </article>
+
+          <article class="bento-card reveal" style="--rd: 70ms">
+            <div class="bento-top">
+              <div class="bento-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+                </svg>
+              </div>
+              <span class="bento-tag mono">02 · CHIPS</span>
+            </div>
+            <h3>Personal Name Chips</h3>
+            <p>Drop <span class="mono-inline">{{first_name}}</span> or <span class="mono-inline">{{shop_name}}</span> and verify the live preview first.</p>
+          </article>
+
+          <article class="bento-card reveal" style="--rd: 140ms">
+            <div class="bento-top">
+              <div class="bento-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+                  <circle cx="9" cy="7" r="4" />
+                  <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                </svg>
+              </div>
+              <span class="bento-tag mono">03 · SYNC</span>
+            </div>
+            <h3>Synced With Storeo</h3>
+            <p>Sign in with your existing Storeo account — customers, templates, and Premium stay synced.</p>
+          </article>
+
+          <article class="bento-card reveal" style="--rd: 210ms">
+            <div class="bento-top">
+              <div class="bento-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="4" width="20" height="16" rx="2" />
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                </svg>
+              </div>
+              <span class="bento-tag mono">04 · EXTRA</span>
+            </div>
+            <h3>BCC Mail &amp; Birthdays</h3>
+            <p>Send private BCC email campaigns or wish customers on their birthdays in one tap.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Download + 3-Step Install Card -->
+    <section class="section section-install" id="install">
+      <div class="container">
+        <div class="download-panel reveal">
+          <div class="download-panel-left">
+            <span class="section-kicker mono">Official Release Build</span>
+            <h2 class="panel-title">Ready to install on Android.</h2>
+            <p class="panel-sub">
+              Signed release APK for Storeo shops. Syncs seamlessly with your existing account.
+            </p>
+
+            <div class="apk-specs">
+              <div class="spec-item">
+                <span class="spec-label">Package</span>
+                <span class="spec-val mono">Storeo-Bulk-v1.0.3.apk</span>
+              </div>
+              <div class="spec-item">
+                <span class="spec-label">Requirement</span>
+                <span class="spec-val">Android 7.0+ &amp; Active SIM</span>
+              </div>
+            </div>
+
+            <div class="panel-actions">
+              <a
+                href="./downloads/Storeo-Bulk-v1.0.3.apk"
+                download="Storeo-Bulk-v1.0.3.apk"
+                class="btn btn-lg btn-white download-trigger"
+              >
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                  <polyline points="7 10 12 15 17 10" />
+                  <line x1="12" y1="15" x2="12" y2="3" />
+                </svg>
+                <span>Download APK (97.4 MB)</span>
+              </a>
+            </div>
+          </div>
+
+          <ol class="install-steps">
+            <li class="step-item">
+              <span class="step-num mono">01</span>
+              <div>
+                <strong>Download the APK</strong>
+                <p>Save the signed installer directly onto your Android phone.</p>
+              </div>
+            </li>
+            <li class="step-item">
+              <span class="step-num mono">02</span>
+              <div>
+                <strong>Allow &amp; Install</strong>
+                <p>Open the file and allow browser installation when prompted.</p>
+              </div>
+            </li>
+            <li class="step-item">
+              <span class="step-num mono">03</span>
+              <div>
+                <strong>Grant SMS Permission</strong>
+                <p>Log in to Storeo and allow SMS once to unlock 1-click bulk sending.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimal Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="./assets/logo.png" alt="Storeo" width="28" height="28" />
+        <span>Storeo · Shop Connects, Smiles Connect</span>
+      </div>
+      <div class="footer-links">
+        <a href="./about.html">About</a>
+        <span aria-hidden="true">·</span>
+        <a href="./privacy.html">Privacy Policy</a>
+        <span aria-hidden="true">·</span>
+        <a href="./terms.html">Terms &amp; Conditions</a>
+        <span aria-hidden="true">·</span>
+        <a href="mailto:info.connect.storeo@gmail.com">info.connect.storeo@gmail.com</a>
+        <span aria-hidden="true">·</span>
+        <a
+          href="https://play.google.com/store/apps/details?id=com.storeo.app"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Play Store App
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Download Bar -->
+  <div class="mobile-dock" id="mobile-dock" aria-hidden="true">
+    <div class="mobile-dock-meta">
+      <strong>Storeo Direct</strong>
+      <span class="mono">v1.0.3 · 97.4 MB</span>
+    </div>
+    <a href="./downloads/Storeo-Bulk-v1.0.3.apk" download="Storeo-Bulk-v1.0.3.apk" class="btn btn-sm btn-primary download-trigger">
+      Download APK
+    </a>
+  </div>
+
+  <!-- Subtle Download Toast -->
+  <div class="toast" id="download-toast" role="status" aria-live="polite" hidden>
+    <span class="dot-emerald"></span>
+    <span>Downloading <strong>Storeo-Bulk-v1.0.3.apk</strong> — open it once finished.</span>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
